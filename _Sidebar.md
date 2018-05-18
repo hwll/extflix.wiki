@@ -4,6 +4,7 @@
 
 * [Home](https://github.com/hwll/extflix/wiki/)
 * [Contributors](https://github.com/hwll/extflix/wiki/contributors)
+* [Changelog](https://github.com/hwll/extflix/wiki/changelog)
 
 ###### INFO
 
