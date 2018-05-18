@@ -1,5 +1,7 @@
 If you're considering adding a plugin to Extflix theres a certain set of criteria you need to follow.
 
+<span style="color:red"> **NOTE** YOU MUST KEEP YOUR FILE UNANIMOUS WITH `scripts.json` </span>
+
 ## plugin.js/plugin.css
 
 To begin with you need place a plugin inside of the `/scripts` folder, it needs to be either of the type `.css` or `.js` in order to inserted via Extflix. 
